@@ -1,0 +1,14 @@
+{
+  "name": "home-tasks",
+  "version": "1.0.0",
+  "description": "Self-hosted two-person household task PWA: chores, renewals, todos, shopping list, and a shared wishlist.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "start:env": "node --env-file=.env app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
